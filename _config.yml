@@ -26,6 +26,7 @@ plugins:
 lsi: false
 safe: true
 incremental: false
+future: true
 highlighter: rouge
 gist:
   noscript: false
