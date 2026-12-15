@@ -9,4 +9,5 @@ excerpt: "Staff Software Engineer reporting for duty."
 
 ![Mozilla logo](/assets/images/mozilla.svg){: width="200"}
 
-Joined the Cloud Engineering team at Mozilla.
+I'm excited to announce that I have joined Mozilla's Cloud Engineering team as
+a Staff Software Engineer.
