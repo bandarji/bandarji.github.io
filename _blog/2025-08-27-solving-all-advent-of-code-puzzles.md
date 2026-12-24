@@ -21,9 +21,9 @@ writing solutions in Python. At this point, I have the following stats:
 | 2020 | 19 | Python - first year to join |
 | 2019 |  2 | C - wrote solution in 2020 |
 | 2018 |  0 | Did not participate |
-| 2017 |  0 | Did not participate |
-| 2016 | 23 | Go - written years later |
-| 2015 | 20 | Go, Rust and Python - written years later |
+| [2017]({% link _blog/2026-10-07-advent-of-code-2017.md %}) |  0 | Did not participate |
+| [2016]({% link _blog/2026-05-11-advent-of-code-2016.md %}) | 23 | Go - written years later |
+| [2015]({% link _blog/2025-10-21-advent-of-code-2015.md %}) | 20 | Go, Rust and Python - written years later |
 
 Now, I plan to write solutions for all years' puzzles, to reinforce my
 understanding of algorithms and programming approaches. Part of the challenge
@@ -63,6 +63,12 @@ opportunities have surfaced for me to expand my know-how.
 
 ## Documentation and Sharing
 
-[Blog posts](https://bandarji.github.io/coding/) will detail my journey. I
-have a [Github repository](https://github.com/bandarji/aoc) to house all
+[Blog posts](https://bandarji.github.io/coding/) will detail my journey. Year
+write-ups so far:
+
+- [Advent of Code 2015]({% link _blog/2025-10-21-advent-of-code-2015.md %})
+- [Advent of Code 2016]({% link _blog/2026-05-11-advent-of-code-2016.md %})
+- [Advent of Code 2017]({% link _blog/2026-10-07-advent-of-code-2017.md %})
+
+I have a [Github repository](https://github.com/bandarji/aoc) to house all
 solutions.
