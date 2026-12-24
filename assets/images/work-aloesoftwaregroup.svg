@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 100 100">
+
+  <!-- Outer leaves -->
+  <path fill="#438C58"
+        d="M47 90C20 87 7 66 5 39
+           C29 49 43 65 47 90Z"/>
+
+  <path fill="#438C58"
+        d="M53 90C80 87 93 66 95 39
+           C71 49 57 65 53 90Z"/>
+
+  <!-- Inner leaves -->
+  <path fill="#65A96B"
+        d="M48 90C25 72 19 43 25 18
+           C43 36 51 61 48 90Z"/>
+
+  <path fill="#65A96B"
+        d="M52 90C75 72 81 43 75 18
+           C57 36 49 61 52 90Z"/>
+
+  <!-- Center leaf -->
+  <path fill="#287A45"
+        d="M50 92C35 63 38 31 50 5
+           C62 31 65 63 50 92Z"/>
+
+</svg>
