@@ -14,7 +14,7 @@ $ cat resume.txt
 
 **Sean Jain Ellis**
 
-## ENGINEERING LEADERSHIP - DEVELOPMENT - INFRASTRUCTURE - DISTRIBUTED SYSTEMS
+## SYSTEMS - SOFTWARE - NETWORKING - LEADERSHIP
 
 Generalist with a breadth of knowlege supporting secure, reliable and scalable
 software deployment operations. Deep technical expertise spanning coding,
@@ -54,7 +54,15 @@ management SaaS platform
 - Built and led a B2B Internet services organization at Information Alliance,
 hiring engineering staff
 
-### Upstart
+### ![Mozilla](/assets/images/work-mozilla.svg){: .work-logo .work-logo-mono } Mozilla
+
+| | |
+| :--- | ---: |
+| Staff Software Engineer / Cloud Engineering | 2026 - Present |
+
+- [Joined on December 15, 2026]({% link _blog/2026-12-15-joined-the-cloud-engineering-team-at-mozilla.md %})
+
+### ![Upstart](/assets/images/work-upstart.svg){: .work-logo } Upstart
 
 | | |
 | :--- | ---: |
@@ -69,7 +77,7 @@ documentation
 - Aligned Compliance and Engineering incident management pipelines onto a
 single tracking platform
 
-### Twitter
+### ![Twitter](/assets/images/work-twitter.svg){: .work-logo } Twitter
 
 | | |
 | :--- | ---: |
@@ -99,7 +107,7 @@ mTLS coverage
 - Developed promotion documents with all engineers, 1 promotion from senior
 to staff
 
-### Box
+### ![Box](/assets/images/work-box.svg){: .work-logo .work-logo-mono } Box
 
 | | |
 | :--- | ---: |
@@ -112,7 +120,7 @@ HAProxy
 - Developed a traffic monitoring service, used to validate network access
 controls
 
-### DreamWorks Animation
+### ![DreamWorks Animation](/assets/images/work-dreamworks.svg){: .work-logo .work-logo-mono } DreamWorks Animation
 
 | | |
 | :--- | ---: |
@@ -159,7 +167,7 @@ spanning tree protocol
 - Updated routing protocols from OSPF to BGP and switching redundancy from
 RSTP to MSTP
 
-### MobiTV
+### ![MobiTV](/assets/images/work-mobitv.svg){: .work-logo } MobiTV
 
 | | |
 | :--- | ---: |
@@ -172,7 +180,7 @@ channel and client growth
 - Migrated operations from Rackspace to distributed colocation; secured
 content ingestion
 
-### First Victoria National Bank
+### ![First Victoria National Bank](/assets/images/work-firstvictorianationalbank.svg){: .work-logo } First Victoria National Bank
 
 | | |
 | :--- | ---: |
@@ -185,7 +193,7 @@ saving $400+k annually
 - Implemented Tarantella and telecom enhancements to optimize remote
 application access
 
-### Information Alliance
+### ![Information Alliance](/assets/images/work-informationalliance.svg){: .work-logo } Information Alliance
 
 | | |
 | :--- | ---: |

@@ -512,6 +512,26 @@ body:not([class*="theme-"]):not(.home) main.site-content {
   --work-amber: #ffb000;
 }
 
+.post-content.work-resume h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.post-content.work-resume .work-logo {
+  width: auto;
+  height: 1.6rem;
+  max-width: 5.5rem;
+  object-fit: contain;
+  flex: 0 0 auto;
+  margin: 0;
+  vertical-align: middle;
+}
+
+.post-content.work-resume .work-logo-mono {
+  filter: invert(1);
+}
+
 .post-content.work-resume table {
   width: 100%;
   margin: 0.25rem 0 0.85rem;
